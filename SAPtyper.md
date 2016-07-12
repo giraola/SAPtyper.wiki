@@ -11,16 +11,10 @@ SAPtyper requires blastn installed in your path.
 
 # Output
 
-genome  SAP
-
-cf1     A
-
-cf2     B
-
-cf3     A
-
-cf4     A/B
-
-cf5     A
-
-cf6     U
+    genome  SAP
+    cf1     A
+    cf2     B
+    cf3     A
+    cf4     A/B
+    cf5     A
+    cf6     U
