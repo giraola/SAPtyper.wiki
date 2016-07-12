@@ -8,6 +8,8 @@ SAPtyper requires blastn installed in your path.
     > source('saptyper.R')
     > fnas<-list.files(pattern='fna')
     > saptyper(genomes=fnas,outfile='cfetus_sap.csv')
+    > q()
+
 
 # Output
 
