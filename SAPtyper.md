@@ -11,6 +11,9 @@ SAPtyper requires blastn installed in your path.
 
 # Output
 
+The output is a tab-separated data frame with two columns containing the genome file name and the SAP type (A, B, A/B or U for unknown).
+
+    > less cfetus_sap.csv
     genome  SAP
     cf1     A
     cf2     B
